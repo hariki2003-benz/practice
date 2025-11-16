@@ -30,11 +30,6 @@ class StudentHandler(BaseHTTPRequestHandler):
         city = get_param("city", "Gotham")
         degree = get_param("degree", "MBBS")
 
-        name = get_param("name", "Hiroshi")
-        age = get_param("age", "24")
-        city = get_param("city", "Tokyo")
-        degree = get_param("degree", "Inventor")
-
         content = f"""<!doctype html>
 <html lang="en">
 <head>
